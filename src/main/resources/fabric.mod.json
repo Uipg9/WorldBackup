@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "worldbackup",
+  "version": "1.0.0",
+  "name": "World Backup",
+  "description": "Automatic world backup and restore for singleplayer worlds. Press J to manage saves.",
+  "authors": [
+    "Uipg9"
+  ],
+  "contact": {
+    "sources": "https://github.com/Uipg9/WorldBackup"
+  },
+  "license": "MIT",
+  "icon": "assets/worldbackup/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.worldbackup.WorldBackupMod"
+    ],
+    "client": [
+      "com.worldbackup.WorldBackupClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
